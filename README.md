@@ -8,6 +8,7 @@ Datenbank-Verwaltung in REDAXO, ohne dass dafür Login-Daten eingegeben werden m
 
 ## Features
 
+- Öffnet sich erst nach Bestätigung mit Passwort oder Passkey, sperrt sich nach 30 Minuten ohne Aktivität wieder
 - Stellt Adminer zur Datenbankverwaltung und Entwicklung bereit (Version: siehe [`vendor-checksum.yml`](vendor-checksum.yml))
 - Generiert `rex_sql_table`-Code für `install.php` und `uninstall.php`
 - Markiert registrierte YForm-Tabellen in der Seitenleiste und verlinkt ihre Feldkonfiguration

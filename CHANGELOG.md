@@ -9,6 +9,8 @@ Version 4.1.0
 - Fehlversuche werden begrenzt (5 Versuche, dann 15 Minuten Pause), Freigaben und Fehlversuche stehen im Systemlog.
 - Vendor-Update 6.3.3 → 6.3.4.
 - `SECURITY.md` für Hoster und Sicherheitsprüfungen: Zweck, Schutzmaßnahmen, Herkunft und Prüfsumme des Vendors.
+- `.htaccess` verweigert den direkten Abruf der AddOn-Dateien (Apache).
+- Neues Titelbild in der README.
 - Verlangt REDAXO 5.15 (Passkeys) und PHP 8.1.
 
 
