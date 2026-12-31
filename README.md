@@ -1,3 +1,5 @@
+![Adminer für REDAXO](https://raw.githubusercontent.com/FriendsOfREDAXO/adminer/main/docs/titel.png)
+
 # [Adminer](https://github.com/vrana/adminer) als REDAXO-Addon
 
 Datenbank-Verwaltung in REDAXO, ohne dass dafür Login-Daten eingegeben werden müssen.
