@@ -1,6 +1,6 @@
 package: adminer
-version: '4.0.8'
-vendor: '6.3.3 adminer'
+version: '4.1.0'
+vendor: '6.3.4 adminer'
 author: Friends Of REDAXO
 supportpage: https://github.com/FriendsOfREDAXO/adminer
 
@@ -13,5 +13,5 @@ page:
     linkAttr: { target: _blank }
 
 requires:
-    php: '>=5.5'
-    redaxo: '^5.0'
+    php: '>=8.1'
+    redaxo: '^5.15'

@@ -4,6 +4,25 @@ if (true === rex::getProperty('live_mode',false))
     {
     exit;
     }
+
+use FriendsOfRedaxo\Adminer\Gate;
+
+$user = rex::requireUser();
+
+// "Logout" in Adminer locks it again (Adminer itself has no login here)
+if (isset($_POST['logout'])) {
+    Gate::lock();
+    rex_response::sendRedirect(rex_url::backendController([], false));
+}
+
+// Adminer opens only after confirming with password or passkey
+if (!Gate::isUnlocked($user)) {
+    Gate::page($user);
+
+    return;
+}
+Gate::touch($user);
+
 require_once __DIR__.'/../functions/function_adminer.php';
 
 $databases = [];

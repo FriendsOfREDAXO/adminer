@@ -1,6 +1,19 @@
 Changelog
 =========
 
+Version 4.1.0
+-----------------------
+
+- Adminer öffnet sich erst nach erneuter Bestätigung: mit dem Passwort oder – wer mit Passkey angemeldet ist – mit dem Passkey (wie im Profil). Die Freigabe gilt nur für diese Sitzung, endet nach 30 Minuten ohne Aktivität und sofort mit „Abmelden“ in Adminer.
+- Links in eine bestimmte Ansicht (z. B. aus yform_adminer) bleiben erhalten: nach dem Entsperren öffnet sich genau diese Ansicht.
+- Fehlversuche werden begrenzt (5 Versuche, dann 15 Minuten Pause), Freigaben und Fehlversuche stehen im Systemlog.
+- Vendor-Update 6.3.3 → 6.3.4.
+- `SECURITY.md` für Hoster und Sicherheitsprüfungen: Zweck, Schutzmaßnahmen, Herkunft und Prüfsumme des Vendors.
+- `.htaccess` verweigert den direkten Abruf der AddOn-Dateien (Apache).
+- Neues Titelbild in der README.
+- Verlangt REDAXO 5.15 (Passkeys) und PHP 8.1.
+
+
 Version 4.0.8
 -----------------------
 
