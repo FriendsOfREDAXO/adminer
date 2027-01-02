@@ -1,6 +1,6 @@
 package: adminer
-version: '4.1.0'
-vendor: '6.3.4 adminer'
+version: '4.1.1'
+vendor: '6.3.5 adminer'
 author: Friends Of REDAXO
 supportpage: https://github.com/FriendsOfREDAXO/adminer
 
