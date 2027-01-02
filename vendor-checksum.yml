@@ -1,11 +1,11 @@
 vendor:
     name: Adminer
     edition: mysql
-    version: '6.3.4'
+    version: '6.3.5'
     path: vendor/adminer.php
-    source: https://github.com/vrana/adminer/releases/download/v6.3.4/adminer-6.3.4-mysql.php
-    release: https://github.com/vrana/adminer/releases/tag/v6.3.4
-    sha256: 381360f0f04268ef271cd8a1c4f8e709c689e875381e3b94512a1bdd6d44daa2
-    size: 450457
-    latest_stable_checked_at: '2026-12-31'
+    source: https://github.com/vrana/adminer/releases/download/v6.3.5/adminer-6.3.5-mysql.php
+    release: https://github.com/vrana/adminer/releases/tag/v6.3.5
+    sha256: 9242461616c11a0c20a0031e0114a2f778050cbfd6e3ea2033295b05ccf63d3e
+    size: 451433
+    latest_stable_checked_at: '2027-01-02'
     byte_identical_to_source: true
